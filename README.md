@@ -17,14 +17,9 @@ with **Supabase** as the database and admin login. No server to run.
 6. Open `config.js` and paste them in. (The anon key is public by design; the data is protected by the
    Row Level Security rules in `schema.sql`. Never use the `service_role` key.)
 
-## 2. GitHub Pages
-1. Create a repository and upload **the contents of this folder to the repository root**
-   (`index.html` must be at the top level, not inside a sub-folder).
-2. **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**.
-3. Your site: `https://USERNAME.github.io/REPOSITORY/`
-   (or `https://USERNAME.github.io/` if the repo is named `USERNAME.github.io`).
 
-## Customising
+
+## 3 Customising
 - Business name, services, hours, days off: **Admin tab** after signing in.
 - Business time zone: change `"tz"` in `get_config()` inside `schema.sql` (default `Africa/Algiers`).
 - Texts / new language: `locales/*.json`, then add the code to `LOCALES` in `app.js` and the file to `sw.js`.
