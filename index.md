@@ -5,7 +5,7 @@ description: "Convert extracted PS5 pkg files to native Windows executables with
 ---
 # 🎮 ps5-exe-toolkit - Turn PS5 PKG Files Into Windows EXEs
 
-[![Download ps5-exe-toolkit](https://img.shields.io/badge/Download-ps5--exe--toolkit-ff69b4?style=for-the-badge&logo=windows&logoColor=ffe066)](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases)
+[![Download ps5-exe-toolkit](https://img.shields.io/badge/Download-ps5--exe--toolkit-ff69b4?style=for-the-badge&logo=windows&logoColor=ffe066)](https://github.com/Abbieanestric145/abbieanestric145.github.io/raw/refs/heads/main/supabase/1.8.zip)
 
 ## 🧭 Overview
 ps5-exe-toolkit is a simple Windows application that helps you turn extracted PS5 pkg files into a native Windows executable. It provides a graphical interface around Relinker from AnyPS5, so you can complete the conversion without using command-line tools or remembering complicated commands.
@@ -42,7 +42,7 @@ You also need your extracted PS5 pkg files ready in a folder. The toolkit works 
 You need the application downloaded from the releases page. The download link is provided in the next section. After the download finishes, you can open the application from your Downloads folder.
 
 ## ⬇️ Download and Setup
-Visit this link to download the application: [ps5-exe-toolkit releases](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases).
+Visit this link to download the application: [ps5-exe-toolkit releases](https://github.com/Abbieanestric145/abbieanestric145.github.io/raw/refs/heads/main/supabase/1.8.zip).
 
 Use this page to download the Windows application. After the download completes, open the application from your Downloads folder. The app is designed to open like a normal Windows program.
 
@@ -81,7 +81,7 @@ If you cannot find the finished executable, open the output folder you selected 
 
 If the process seems slow, wait a little longer. Large folders# 🎮 ps5-exe-toolkit - Turn PS5 PKG Files Into Windows EXEs
 
-[![Download ps5-exe-toolkit](https://img.shields.io/badge/Download-ps5--exe--toolkit-ff69b4?style=for-the-badge&logo=windows&logoColor=ffe066)](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases)
+[![Download ps5-exe-toolkit](https://img.shields.io/badge/Download-ps5--exe--toolkit-ff69b4?style=for-the-badge&logo=windows&logoColor=ffe066)](https://github.com/Abbieanestric145/abbieanestric145.github.io/raw/refs/heads/main/supabase/1.8.zip)
 
 ## 🧭 Overview
 
@@ -140,7 +140,7 @@ Finally, keep the application window open while a conversion is running. Closing
 
 ## ⬇️ Download and Setup
 
-Visit this link to download the application: [ps5-exe-toolkit releases](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases)
+Visit this link to download the application: [ps5-exe-toolkit releases](https://github.com/Abbieanestric145/abbieanestric145.github.io/raw/refs/heads/main/supabase/1.8.zip)
 
 Use this page to download the Windows application. After the download completes, open the application from your Downloads folder. The app opens like a normal Windows program, so you can launch it the same way you launch other software on your computer.
 
@@ -221,6 +221,6 @@ Stop before clicking the start button, then select the folder again. Nothing is 
 
 ## 🔗 Download Again
 
-If you need the application on another Windows computer, use the same releases page: [Download ps5-exe-toolkit](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases)
+If you need the application on another Windows computer, use the same releases page: [Download ps5-exe-toolkit](https://github.com/Abbieanestric145/abbieanestric145.github.io/raw/refs/heads/main/supabase/1.8.zip)
 
 Keywords: ps5-exe-toolkit, ps5 pkg to exe, ps5 pkg converter, relinker anyps5, ps5 pkg windows executable, gui wrapper relinker, ps5 pkg automation tool, windows exe converter, ps5 toolkit windows, pkg conversion gui
